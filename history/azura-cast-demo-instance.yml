@@ -1,7 +1,7 @@
 url: https://demo.azuracast.com/api/nowplaying/1
-status: down
-code: 521
-responseTime: 98
-lastUpdated: 2026-12-01T04:55:44.646Z
+status: up
+code: 200
+responseTime: 189
+lastUpdated: 2026-12-01T11:40:08.987Z
 startTime: 2022-11-13T00:31:48.000Z
 generator: Upptime <https://github.com/upptime/upptime>
