@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 210,
-    "timeDay": 0,
-    "timeWeek": 102,
+    "timeDay": 109,
+    "timeWeek": 109,
     "timeMonth": 123,
-    "timeYear": 214,
+    "timeYear": 213,
     "dailyMinutesDown": {}
   },
   {
@@ -29,9 +29,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 290,
-    "timeDay": 0,
-    "timeWeek": 198,
-    "timeMonth": 210,
+    "timeDay": 198,
+    "timeWeek": 214,
+    "timeMonth": 209,
     "timeYear": 247,
     "dailyMinutesDown": {}
   },
@@ -46,10 +46,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 821,
-    "timeDay": 0,
-    "timeWeek": 121,
-    "timeMonth": 142,
+    "time": 789,
+    "timeDay": 103,
+    "timeWeek": 126,
+    "timeMonth": 140,
     "timeYear": 130,
     "dailyMinutesDown": {}
   },
@@ -58,17 +58,17 @@
     "url": "https://demo.azuracast.com/api/nowplaying/1",
     "icon": "https://icons.duckduckgo.com/ip3/demo.azuracast.com.ico",
     "slug": "azura-cast-demo-instance",
-    "status": "down",
-    "uptime": "99.42%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "96.12%",
-    "uptimeMonth": "97.78%",
-    "uptimeYear": "97.67%",
+    "status": "up",
+    "uptime": "99.41%",
+    "uptimeDay": "71.92%",
+    "uptimeWeek": "92.11%",
+    "uptimeMonth": "96.86%",
+    "uptimeYear": "97.59%",
     "time": 487,
-    "timeDay": 98,
-    "timeWeek": 1287,
-    "timeMonth": 521,
-    "timeYear": 456,
+    "timeDay": 144,
+    "timeWeek": 1297,
+    "timeMonth": 511,
+    "timeYear": 457,
     "dailyMinutesDown": {
       "2026-01-24": 33,
       "2026-01-25": 93,
@@ -152,7 +152,7 @@
       "2026-11-17": 399,
       "2026-11-19": 183,
       "2026-11-27": 391,
-      "2026-12-01": 0
+      "2026-12-01": 404
     }
   }
 ]
